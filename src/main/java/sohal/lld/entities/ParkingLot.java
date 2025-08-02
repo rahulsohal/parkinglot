@@ -1,0 +1,1 @@
+package sohal.lld.entities;import java.util.Map;public class ParkingLot {    Map<Integer, ParkingFloor> parking;}

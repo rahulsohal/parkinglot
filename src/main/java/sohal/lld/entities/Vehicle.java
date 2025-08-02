@@ -1,0 +1,1 @@
+package sohal.lld.entities;import sohal.lld.enums.VehicleType;public class Vehicle {    private String vehicleId;    private VehicleType vehicleType;    private String contact;    private Long ticketId;    private Long entryTimeStamp;}

@@ -1,0 +1,1 @@
+package sohal.lld.entities;import sohal.lld.enums.Status;public class Ticket {    private Long ticketId;    private String vehicleId;    private Long spotId;    private Long entryTime;    private Long exitTime;    private Status status;    private double charge;    private String paymentId;}

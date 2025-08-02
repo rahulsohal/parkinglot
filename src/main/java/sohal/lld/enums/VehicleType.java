@@ -1,0 +1,1 @@
+package sohal.lld.enums;public enum VehicleType {    BIKE,    CAR,    TRUCK;}

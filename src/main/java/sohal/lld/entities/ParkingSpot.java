@@ -1,0 +1,1 @@
+package sohal.lld.entities;import sohal.lld.enums.SpotType;public class ParkingSpot {    private Long spotId;    private SpotType spotType;    private String vehicleId;    private boolean isAvailable;    private int floorNo;}

@@ -1,0 +1,1 @@
+package sohal.lld.enums;public enum Status {    OPEN,    CLOSED;}

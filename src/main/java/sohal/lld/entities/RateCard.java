@@ -1,0 +1,1 @@
+package sohal.lld.entities;public class RateCard {}

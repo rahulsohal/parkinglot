@@ -1,0 +1,1 @@
+package sohal.lld.enums;public enum SpotType {    SMALL,    MEDIUM,    LARGE;}

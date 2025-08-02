@@ -1,0 +1,1 @@
+package sohal.lld.entities.stub;public class Payment {    private String paymentId;    private String paymentMethod;    // Later we can add payment done and payment time ticket id etc.}

@@ -1,0 +1,1 @@
+package sohal.lld.entities;import sohal.lld.enums.VehicleType;import java.util.List;import java.util.Map;import java.util.Queue;public class ParkingFloor {    private Map<VehicleType, Queue<ParkingSpot>> floorMap;    private Map<String, ParkingSpot> occupiedSpots;}
