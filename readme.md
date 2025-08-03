@@ -1,0 +1,1 @@
+Parking LotBasic Design with1. Multiple entry and Exits.2. Types of Vehicles(BIKE, CAR, TRUCK)3. Types of parking spot,4. ParkingTicket creation on entry of vehicle5. Fee Calculation on exit.Handled Multithreading:1. Handled concurrency scenarios2. Custom data generation with Runner class3. Controlled simulation of scenarios.
