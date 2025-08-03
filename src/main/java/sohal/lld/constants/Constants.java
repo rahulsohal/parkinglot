@@ -1,0 +1,1 @@
+package sohal.lld.constants;public class Constants {    public static final int NO_OF_FLOORS = 2;}
